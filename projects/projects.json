@@ -55,11 +55,21 @@
   {
     "name": "Maleria Detection",
     "desc": "Malaria Detection Using Deep Learning is a CNN-based medical image classification project that detects malaria from microscopic blood smear images. ",
-    "image": "malaria",
+    "image": "malaria1",
     "category": "ml",
     "links": {
       "view": "https://github.com/Pranjalchansa/malaria-detection-deep-learning-aiml",
       "code": "https://github.com/Pranjalchansa/malaria-detection-deep-learning-aiml"
+    }
+  },
+  {
+    "name": "small projects",
+    "desc": "Developed some small projects using HTML, CSS, and JavaScript. These projects include a simple counter, a shopping cart, and a quiz app. Each project is designed to demonstrate basic web development skills and can be used as a starting point for more complex applications.",
+    "image": "smallprojects",
+    "category": "basicweb",
+    "links": {
+      "view": "https://github.com/Pranjalchansa/Small_projects",
+      "code": "https://github.com/Pranjalchansa/Small_projects"
     }
   }
 ]
