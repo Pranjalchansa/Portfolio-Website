@@ -76,7 +76,7 @@ Portfolio-Website/
 Clone the repository
 
 ```bash
-git clone https://github.com/Pranjalchansa/Portfolio-Website.git
+git clone https://github.com/Pranjalchansa/Portfolio-Websitee.git
 ```
 
 Move into the project directory

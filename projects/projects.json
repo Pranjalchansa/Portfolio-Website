@@ -14,7 +14,7 @@
     "name": "Banking-Management-System",
     "desc": "A simple banking management system built with HTML, CSS, and JavaScript.",
     "image": "banking",
-    "category": "basicweb",
+    "category": "springboot",
     "links": {
       "view": "https://banking-managemnet-system.onrender.com/",
       "code": "https://github.com/Pranjalchansa/Banking-Management-System"
@@ -55,7 +55,7 @@
   {
     "name": "Maleria Detection",
     "desc": "Malaria Detection Using Deep Learning is a CNN-based medical image classification project that detects malaria from microscopic blood smear images. ",
-    "image": "malaria1",
+    "image": "malaria",
     "category": "ml",
     "links": {
       "view": "https://github.com/Pranjalchansa/malaria-detection-deep-learning-aiml",

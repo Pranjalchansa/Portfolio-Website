@@ -2,9 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore Pranjal Chansauriya's software development projects, web applications and technical work."
+    />
+
+    <meta name="author" content="Pranjal Chansauriya" />
+
+    <meta name="theme-color" content="#090b17" />
+
+    <title>Projects | Pranjal Chansauriya</title>
+
+    <!-- Main CSS -->
     <link rel="stylesheet" href="./style.css" />
+
     <!-- Font Awesome -->
     <link
       rel="stylesheet"
@@ -13,95 +27,177 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+
+    <!-- Favicon -->
     <link
       id="favicon"
-      rel="shortcut icon"
+      rel="icon"
       href="/assets/images/favicon.png"
-      type="image/x-png"
+      type="image/png"
     />
-    <title>Projects | Portfolio Pranjal Chansauriya</title>
   </head>
-  <body oncontextmenu="return false;">
-    <!-- navbar starts -->
-    <header>
-      <a href="/" class="logo"
-        ><i class="fas fa-user-circle"></i> Pranjal Chansauriya</a
-      >
 
-      <div id="menu" class="fas fa-bars"></div>
-      <nav class="navbar">
+  <body>
+    <!-- ================= NAVBAR START ================= -->
+
+    <header>
+      <a href="/#home" class="logo">
+        <i class="fas fa-user-circle" aria-hidden="true"></i>
+        Pranjal Chansauriya
+      </a>
+
+      <!-- Mobile Menu -->
+
+      <button
+        id="menu"
+        class="fas fa-bars"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-controls="navbar"
+        style="background: transparent; border: none"
+      ></button>
+
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
         <ul>
-          <li><a href="/#home">Home</a></li>
-          <li><a href="/#about">About</a></li>
-          <li><a href="/#skills">Skills</a></li>
-          <li><a href="/#education">Education</a></li>
-          <li><a class="active" href="/#work">Work</a></li>
-          <li><a href="/#experience">Experience</a></li>
-          <li><a href="/#contact">Contact</a></li>
+          <li>
+            <a href="/#home">Home</a>
+          </li>
+
+          <li>
+            <a href="/#about">About</a>
+          </li>
+
+          <li>
+            <a href="/#skills">Skills</a>
+          </li>
+
+          <li>
+            <a href="/#education">Education</a>
+          </li>
+
+          <li>
+            <a class="active" href="#work" aria-current="page"> Projects </a>
+          </li>
+
+          <li>
+            <a href="/#experience">Experience</a>
+          </li>
+
+          <li>
+            <a href="/#contact">Contact</a>
+          </li>
         </ul>
       </nav>
     </header>
-    <!-- navbar ends -->
 
-    <!-- work project section starts -->
-    <section class="work" id="work">
-      <h2 class="heading">
-        <i class="fas fa-laptop-code"></i> Projects <span>Made</span>
-      </h2>
+    <!-- ================= NAVBAR END ================= -->
 
-      <div id="filters" class="button-group">
-        <button class="btn is-checked" data-filter="*">All Projects</button>
-        <button class="btn" data-filter=".mern">MERN Stack</button>
-        <button class="btn" data-filter=".lamp">LAMP Stack</button>
-        <button class="btn" data-filter=".basicweb">Basic Web</button>
-        <!-- <button class="btn" data-filter=".android">Android App</button> -->
-      </div>
+    <!-- ================= MAIN CONTENT ================= -->
 
-      <div class="box-container"></div>
+    <main>
+      <!-- ================= PROJECT SECTION ================= -->
 
-      <div class="backbtn">
-        <a href="../index.html" class="btn">
-          <i class="fas fa-arrow-left"></i>
-          <span>Back to Home</span>
-        </a>
-      </div>
-    </section>
-    <!-- work project section ends -->
+      <section class="work" id="work">
+        <h1 class="heading">
+          <i class="fas fa-laptop-code" aria-hidden="true"></i>
 
-    <!-- scroll top btn -->
-    <a href="#work" class="fas fa-angle-up" id="scroll-top"></a>
-    <!-- scroll back to top -->
+          My <span>Projects</span>
+        </h1>
 
-    <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-    <!-- jquery cdn -->
+        <!-- Project Category Filters -->
+
+        <div
+          id="filters"
+          class="button-group"
+          role="group"
+          aria-label="Filter projects"
+        >
+          <button type="button" class="btn is-checked" data-filter="*">
+            All Projects
+          </button>
+
+          <button type="button" class="btn" data-filter=".mern">
+            MERN Stack
+          </button>
+
+          <button type="button" class="btn" data-filter=".springboot">
+            Spring Boot
+          </button>
+
+          <button type="button" class="btn" data-filter=".lamp">
+            LAMP Stack
+          </button>
+
+          <button type="button" class="btn" data-filter=".basicweb">
+            Web Development
+          </button>
+        </div>
+
+        <!-- Dynamic Project Cards -->
+
+        <div class="box-container">
+          <p class="loading-message" style="text-align: center; width: 100%">
+            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+
+            Loading projects...
+          </p>
+        </div>
+
+        <!-- Back to Home Button -->
+
+        <div class="backbtn">
+          <a href="/#home" class="btn">
+            <i class="fas fa-arrow-left" aria-hidden="true"></i>
+
+            <span>Back to Home</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= PROJECT SECTION END ================= -->
+    </main>
+
+    <!-- ================= SCROLL TO TOP ================= -->
+
+    <a
+      href="#work"
+      class="fas fa-angle-up"
+      id="scroll-top"
+      aria-label="Scroll to top"
+    ></a>
+
+    <!-- ================= JAVASCRIPT DISABLED MESSAGE ================= -->
+
+    <noscript>
+      <p style="text-align: center; padding: 20px">
+        Please enable JavaScript to view the projects.
+      </p>
+    </noscript>
+
+    <!-- ================= JAVASCRIPT LIBRARIES ================= -->
+
+    <!-- jQuery -->
+
     <script
       src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
       integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      defer
     ></script>
 
-    <!-- vanilla tilt.js links -->
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
-      integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    ></script>
+    <!-- Isotope Project Filtering -->
 
-    <!-- scroll reveal anim -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- isotope filter plugin cdn -->
     <script
       src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"
       integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      defer
     ></script>
 
-    <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+    <!-- Main JavaScript -->
 
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
   </body>
 </html>
